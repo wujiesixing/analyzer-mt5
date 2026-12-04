@@ -1,0 +1,4 @@
+node_modules/
+dist/
+/public/bridge-downloads/
+.DS_Store

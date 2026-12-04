@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Trade Lens · MT5 本机测试",
+  "version": "0.1.0",
+  "description": "让 Trade Lens 通过本机 MetaTrader 5 MCP 读取当前账户的交易历史。",
+  "permissions": ["storage"],
+  "host_permissions": ["http://127.0.0.1/*"],
+  "background": {
+    "service_worker": "worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "MT5 本机测试",
+    "default_popup": "settings.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://wujiesixing.github.io/analyzer-mt5/*"],
+      "js": ["page.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

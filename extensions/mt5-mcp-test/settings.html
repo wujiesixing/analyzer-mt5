@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Trade Lens · MT5 本机连接</title>
+    <style>
+      body { background: #121824; color: #eff3fc; font: 15px system-ui, sans-serif; margin: 24px; min-width: 280px; }
+      main { max-width: 470px; }
+      h1 { font-size: 20px; margin: 0 0 12px; }
+      p { color: #c3cde0; line-height: 1.5; }
+      label, input { display: block; }
+      input { box-sizing: border-box; margin: 8px 0 16px; width: 100%; padding: 9px; color: inherit; background: #1c2536; border: 1px solid #45516a; border-radius: 6px; }
+      button { padding: 8px 14px; color: #101827; background: #aacaed; border: 0; border-radius: 6px; font: inherit; font-weight: 600; cursor: pointer; }
+      button:disabled { opacity: 0.6; cursor: default; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>MT5 本机连接</h1>
+      <p>在 MT5 的「工具 → 选项 → MCP」启用内置服务并保存。把上方的本机 API 密钥粘贴到这里。</p>
+      <form id="settings">
+        <label for="token">本机 MCP API 密钥</label>
+        <input id="token" type="password" autocomplete="off" spellcheck="false" required />
+        <button type="submit">验证并保存</button>
+      </form>
+      <p id="status" role="status" aria-live="polite"></p>
+    </main>
+    <script src="settings.js"></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Trade Bridge
+Exec=/bin/sh -c "exec /bin/sh \\"\\$(dirname -- \\"\\$1\\")/TradeBridge.sh\\"" sh %k
+Terminal=true
+Categories=Office;Finance;
